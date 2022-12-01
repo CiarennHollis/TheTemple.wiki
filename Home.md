@@ -10,8 +10,11 @@ This journal will log the design process of the creation of this level from the 
 * [1.0. Theme](https://github.com/CiarennHollis/SinglePlayerMap/wiki/1.0.-Theme)
 * [1.1. Enemies](https://github.com/CiarennHollis/SinglePlayerMap/wiki/1.1.-Enemies)
 * [1.2. Area and Bubble Diagram](https://github.com/CiarennHollis/SinglePlayerMap/wiki/1.2.-Areas-and-Bubble-Diagram)
+* [1.3. Top Down and Gameplay Walkthrough](https://github.com/CiarennHollis/SinglePlayerMap/wiki/1.3.-Top-Down-and-Gameplay-Walkthrough)
+* [1.4. Metrics](https://github.com/CiarennHollis/SinglePlayerMap/wiki/1.4.-Metrics)
 
 ## Production
-
+* [2.0. Greybox Iteration I](https://github.com/CiarennHollis/SinglePlayerMap/wiki/2.0.-Greybox-Iteration-I)
 
 ## Postproduction
+* [9.0. Credits](https://github.com/CiarennHollis/SinglePlayerMap/wiki/9.0.-Credits)
