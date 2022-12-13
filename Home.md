@@ -18,7 +18,7 @@ This journal will log the design process of the creation of this level from the 
 * [2.1. Initial Playtests](https://github.com/CiarennHollis/TheTemple/wiki/2.1.-Initial-Playtests)
 * [2.2. Gameplay and Greybox Iteration 2](https://github.com/CiarennHollis/TheTemple/wiki/2.2.-Gameplay-and-Greybox-Iteration-2)
 * [2.3. Playtest 1](https://github.com/CiarennHollis/TheTemple/wiki/2.3.--Playtest-I)
-* [2.4. Gameplay and Greybox Iteration 3](https://github.com/CiarennHollis/TheTemple/wiki/2.4.-Iteration-3)
+* [2.4. Gameplay and Greybox Iteration 3](https://github.com/CiarennHollis/TheTemple/wiki/2.4.-Gameplay-and-Greybox-Iteration-3)
 * [2.5. Lighting and Texturing](https://github.com/CiarennHollis/TheTemple/wiki/2.5.-Lighting-and-Textures)
 
 ## Postproduction
