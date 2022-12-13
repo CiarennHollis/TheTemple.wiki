@@ -17,6 +17,7 @@ This journal will log the design process of the creation of this level from the 
 * [2.0. Greybox Iteration I](https://github.com/CiarennHollis/SinglePlayerMap/wiki/2.0.-Greybox-Iteration-I)
 * [2.1. Initial Playtests](https://github.com/CiarennHollis/TheTemple/wiki/2.1.-Initial-Playtests)
 * [2.2. Gameplay and Greybox Iteration 2](https://github.com/CiarennHollis/TheTemple/wiki/2.2.-Gameplay-and-Greybox-Iteration-2)
+* [2.3. Playtest 1](https://github.com/CiarennHollis/TheTemple/wiki/2.3.--Playtest-I)
 
 ## Postproduction
 * [9.0. Credits](https://github.com/CiarennHollis/SinglePlayerMap/wiki/9.0.-Credits)
