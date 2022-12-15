@@ -22,4 +22,4 @@ This journal will log the design process of the creation of this level from the 
 * [2.5. Lighting and Texturing](https://github.com/CiarennHollis/TheTemple/wiki/2.5.-Lighting-and-Textures)
 
 ## Postproduction
-* [9.0. Credits](https://github.com/CiarennHollis/SinglePlayerMap/wiki/9.0.-Credits)
+* [3.1. Credits](https://github.com/CiarennHollis/TheTemple/wiki/3.1.-Credits)
