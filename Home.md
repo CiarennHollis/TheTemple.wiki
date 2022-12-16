@@ -22,4 +22,6 @@ This journal will log the design process of the creation of this level from the 
 * [2.5. Lighting and Texturing](https://github.com/CiarennHollis/TheTemple/wiki/2.5.-Lighting-and-Textures)
 
 ## Postproduction
+* [3.0. Final Map](https://github.com/CiarennHollis/TheTemple/wiki/3.0.-Final-Map-Showcase)
+* [3.1. Post Mortem](https://github.com/CiarennHollis/TheTemple/wiki/3.1.-Post-Mortem)
 * [3.2. Credits](https://github.com/CiarennHollis/TheTemple/wiki/3.2.-Credits)
